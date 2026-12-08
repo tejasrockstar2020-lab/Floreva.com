@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build a bouquet | Floreva</title>
+<meta name="description" content="Floreva: flower bouquets made from recycled pipe cleaners, from Bengaluru.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Sacramento&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">Floreva</a>
+  <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav"><a href="index.html">Home</a><a href="products.html">Shop</a><a href="custom.html" aria-current=page>Build a bouquet</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="faq.html">Care & FAQ</a><a href="contact.html">Basket <b id=count>0</b></a></nav>
+</header>
+<main>
+<section><h1>Build a bouquet</h1><div class="split"><div class="art card" id="preview"></div>
+<form id="builder"><fieldset><legend>Flower colours</legend><div id="swatches"></div></fieldset>
+<label>Number of flowers: <output id="n">5</output><input type="range" name="count" min="1" max="12" value="5"></label>
+<label>Wrap colour<select name="wrap"><option value="2c3170">Navy</option><option value="c2185b">Pink</option><option value="a98467">Kraft brown</option><option value="e8e4f0">White</option><option value="17171c">Black</option><option value="bfe3f2">Light blue</option><option value="dcc6ee">Lilac</option></select></label>
+<label>Note for the card<input name="note" maxlength="80"></label>
+<button class="btn">Add to basket</button></form></div></section>
+<section><h2>Gift ideas</h2><div class="grid"><article class="card"><h3>Birthday</h3><p>A mix of bright colours.</p></article><article class="card"><h3>Anniversary</h3><p>Reds and pinks.</p></article><article class="card"><h3>Graduation</h3><p>Yellows with your college colours.</p></article><article class="card"><h3>Thank you</h3><p>A single stem or soft purples.</p></article><article class="card"><h3>Farewell</h3><p>Blues and whites as a desk keepsake.</p></article><article class="card"><h3>Home decor</h3><p>Colours that match the room.</p></article></div></section>
+</main>
+<footer><p class="script">Beauty that never fades</p><p>Floreva, Bengaluru</p>
+<p><a href="products.html">Shop</a> · <a href="faq.html">Care &amp; FAQ</a> · <a href="contact.html">Enquire</a></p></footer>
+<div id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="script.js"></script>
+<script src="animations.js"></script>
+</body>
+</html>
